@@ -1,0 +1,4 @@
+Phishing email|R001|qe|12/12/2019|df|Email|name@gmail.com|
+Phishing email|R002|Lolo|20/11/2016|Email pretending to be my bank|Email|alerts@bank.co|Email pretending to be my bank
+Phone scam|R003|Lopez Amelie|22/11/2026|Caller asked for my PIN|Email|0871234567|Bank of Ireland
+Fake website|R004|Donal|25/11/2026|Shoes never arrived|Email|cheap-shoes.shop|true
