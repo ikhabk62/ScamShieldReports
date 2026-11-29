@@ -2,7 +2,7 @@
  * ViewReportsGUI.java
  * Rev 3.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Form 2 of the Scam Reports section: shows every saved report with its risk
  * level, lets the user search by keyword and/or type, see all the details of

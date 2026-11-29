@@ -2,7 +2,7 @@
  * ScamShieldApp.java
  * Rev 1.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * The single app class that launches the project (the class the Play button runs).
  */

@@ -2,7 +2,7 @@
  * FakeWebsiteReport.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * A fake shopping or login website: stores its address and whether money was paid.
  * Inherits the shared details from ScamReport.

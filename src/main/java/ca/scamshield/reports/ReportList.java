@@ -2,7 +2,7 @@
  * ReportList.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Keeps every ScamReport in an ArrayList and provides add, display, search
  * and delete, plus saving to and loading from a text file.

@@ -2,7 +2,7 @@
  * ScamReport.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Abstract parent class for every scam report. Holds the details that all
  * reports share. Each type of report (phishing, phone, fake website) is a

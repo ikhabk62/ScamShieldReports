@@ -2,7 +2,7 @@
  * PhishingReport.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * A scam that arrived by email: stores the sender's address and the link it contained.
  * Inherits the shared details from ScamReport.

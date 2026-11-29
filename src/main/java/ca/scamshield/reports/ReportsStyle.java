@@ -2,7 +2,7 @@
  * ReportsStyle.java
  * Rev 4.1
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Holds the colours, fonts and reusable pieces used by every Scam Reports screen.
  * The look matches our Scam Shield project proposal: a white page with a light

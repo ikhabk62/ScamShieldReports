@@ -2,7 +2,7 @@
  * MainMenu.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Landing page of my individual Checkpoint 3 project. In the group project
  * the group's main menu (MainMenuFrame) links to all three sections.

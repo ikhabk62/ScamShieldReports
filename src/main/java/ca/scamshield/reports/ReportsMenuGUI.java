@@ -2,7 +2,7 @@
  * ReportsMenuGUI.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * First screen of the Scam Reports section, opened from the main menu.
  * Shows how many reports are saved and opens the two forms of the section:

@@ -2,7 +2,7 @@
  * PhoneScamReport.java
  * Rev 2.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * A scam by phone call or text: stores the number and who the caller pretended to be.
  * Inherits the shared details from ScamReport.

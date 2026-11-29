@@ -2,7 +2,7 @@
  * SubmitReportGUI.java
  * Rev 3.0
  * 28/11/2026
- * @author Inès Khabkhabi - x________
+ * @author Inès Khabkhabi - x25116169@student.ncirl.ie
  *
  * Form 1 of the Scam Reports section: the user enters the details of a scam.
  * The fields match the attributes of ScamReport and its three subclasses
